@@ -7,6 +7,9 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
       npm:
         patterns: ["*"]
     ignore:
@@ -23,6 +26,9 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      github-actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
       actions:
         patterns: ["*"]
     commit-message:
