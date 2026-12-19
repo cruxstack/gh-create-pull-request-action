@@ -5,8 +5,11 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 5
     groups:
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
       npm:
         patterns: ["*"]
     ignore:
@@ -21,8 +24,11 @@ updates:
     schedule:
       interval: weekly
     cooldown:
-      default-days: 7
+      default-days: 5
     groups:
+      github-actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
       actions:
         patterns: ["*"]
     commit-message:
