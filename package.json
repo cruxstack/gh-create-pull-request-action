@@ -2,7 +2,7 @@
   "name": "gh-create-pull-request-action",
   "private": true,
   "description": "Commit local changes through the GitHub API and open or update a pull request.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": ">=24"
