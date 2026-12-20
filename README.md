@@ -118,7 +118,7 @@ Commit `dist/` together with source changes; CI fails when it is stale.
 
 ## License
 
-[MIT](LICENSE)
+Apache-2.0. See [LICENSE](LICENSE).
 
 ## Acknowledgements
 
